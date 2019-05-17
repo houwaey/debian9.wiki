@@ -18,8 +18,10 @@ _(**Note**: APT maintains the package index which is a database of available pac
 **Why to use** `sudo apt-get install -f` after `sudo dpkg -i /path/to/deb/file` (mentioned in first method).
 From `man apt-get`
 
-` -f, --fix-broken`
-           `Fix; attempt to correct a system with broken dependencies in place.`
+```
+-f, --fix-broken
+           Fix; attempt to correct a system with broken dependencies in place.
+```
 
 When `dpkg `install a package and package dependency is not satisfied, it leaves the package in `unconfigured `state and that package is considered as broken.
 
