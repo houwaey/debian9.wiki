@@ -1,4 +1,4 @@
-Reference: [https://www.pcsuggest.com/](https://www.pcsuggest.com/how-to-use-an-iso-file-as-offline-repository-in-debian/)
+Source: [https://www.pcsuggest.com/](https://www.pcsuggest.com/how-to-use-an-iso-file-as-offline-repository-in-debian/)
 
 No internet connection ? still you can install packages on Debian or Ubuntu from the installer CD/DVD ISO file. This trick is very useful in case of downgrading a package, which is no longer available, also saves a lot of valuable data.
 
