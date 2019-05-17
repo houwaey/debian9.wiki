@@ -1,4 +1,4 @@
-Reference: [https://unix.stackexchange.com](https://unix.stackexchange.com/questions/159094/how-to-install-a-deb-file-by-dpkg-i-or-by-apt)
+Source: [https://unix.stackexchange.com](https://unix.stackexchange.com/questions/159094/how-to-install-a-deb-file-by-dpkg-i-or-by-apt)
 
 When you use `apt `to install a package, under the hood it uses `dpkg`. When you install a package using apt, it first creates a list of all the dependencies and downloads it from the repository.
 
