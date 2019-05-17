@@ -13,3 +13,14 @@ With old `apt-get` versions you must first move your deb file to `/var/cache/apt
 
 _(**Note**: APT maintains the package index which is a database of available packages available in repo defined in `/etc/apt/sources.list` file and in the `/etc/apt/sources.list.d` directory. All these methods will fail to satisfy the software dependency if the dependencies required by the deb is not present in the package index.)_
 
+***
+
+**Why to use** `sudo apt-get install -f` after `sudo dpkg -i /path/to/deb/file` (mentioned in first method).
+From `man apt-get`
+
+` -f, --fix-broken`
+           `Fix; attempt to correct a system with broken dependencies in place.`
+
+When `dpkg `install a package and package dependency is not satisfied, it leaves the package in `unconfigured `state and that package is considered as broken.
+
+`sudo apt-get install -f` command tries to fix this broken package by installing the missing dependency.
